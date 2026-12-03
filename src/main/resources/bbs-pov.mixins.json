@@ -65,6 +65,7 @@
     "minecraft.MerchantScreenPovAccessor",
     "minecraft.ParticleManagerPovAccessor",
     "minecraft.ParticleManagerPovMixin",
+    "minecraft.ParticleManagerPlaybackPovMixin",
     "minecraft.ParticlePovAccessor",
     "minecraft.ScreenPovMixin",
     "minecraft.StonecutterScreenPovMixin",

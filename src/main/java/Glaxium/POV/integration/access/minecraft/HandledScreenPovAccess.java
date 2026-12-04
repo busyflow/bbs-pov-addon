@@ -1,14 +1,14 @@
 package Glaxium.POV.integration.access.minecraft;
 
+import java.util.Set;
 import net.minecraft.screen.slot.Slot;
 
-import java.util.Set;
+public interface HandledScreenPovAccess {
+   Set<Slot> bbsPov$getCursorDragSlots();
 
-/** Feature-facing accessor. Mixin implements this; do not import mixin types from features. */
-public interface HandledScreenPovAccess
-{
-    Set<Slot> bbsPov$getCursorDragSlots();
-    boolean bbsPov$isCursorDragging();
-    int bbsPov$getDraggedStackRemainder();
-    int bbsPov$getHeldButtonType();
+   boolean bbsPov$isCursorDragging();
+
+   int bbsPov$getDraggedStackRemainder();
+
+   int bbsPov$getHeldButtonType();
 }

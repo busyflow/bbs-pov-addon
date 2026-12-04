@@ -1,8 +1,9 @@
 plugins {
-    id 'fabric-loom' version '1.6-SNAPSHOT'
+    id 'fabric-loom' version '1.15-SNAPSHOT'
+    id 'maven-publish'
 }
 
-version = project.mod_version + "-" + minecraft_version
+version = project.mod_version
 group = project.maven_group
 
 base {
@@ -10,6 +11,7 @@ base {
 }
 
 repositories {
+    mavenCentral()
 }
 
 dependencies {
@@ -18,15 +20,14 @@ dependencies {
     modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
     modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
 
-    modImplementation files("libs/${project.bbs_jar}")
-    modCompileOnly fileTree(dir: 'run/mods', include: 'iris*.jar')
+    modImplementation files("libs/bbs-2.8-1.20.1.jar")
 }
 
-loom {
-    runs {
-        client {
-            property 'sodium.checks.issue2561', 'false'
-        }
+processResources {
+    inputs.property "version", project.version
+
+    filesMatching("fabric.mod.json") {
+        expand "version": project.version
     }
 }
 
@@ -37,12 +38,4 @@ tasks.withType(JavaCompile).configureEach {
 java {
     sourceCompatibility = JavaVersion.VERSION_17
     targetCompatibility = JavaVersion.VERSION_17
-}
-
-processResources {
-    inputs.property "version", project.version
-
-    filesMatching("fabric.mod.json") {
-        expand "version": project.version
-    }
 }

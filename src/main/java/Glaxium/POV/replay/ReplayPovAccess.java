@@ -1,13 +1,18 @@
 package Glaxium.POV.replay;
 
 import mchorse.bbs_mod.settings.values.numeric.ValueBoolean;
+import mchorse.bbs_mod.settings.values.numeric.ValueFloat;
 
-/** Persistent BBS-POV settings attached to every BBS replay. */
-public interface ReplayPovAccess
-{
-    ValueBoolean bbsPov$getOverlayEnabled();
+public interface ReplayPovAccess {
+   ValueBoolean bbsPov$getOverlayEnabled();
 
-    ValueBoolean bbsPov$getHardcoreLook();
+   ValueBoolean bbsPov$getHardcoreLook();
 
-    ValueBoolean bbsPov$getCameraShake();
+   ValueBoolean bbsPov$getCameraShake();
+
+   ValueBoolean bbsPov$getRealView();
+
+   ValueFloat bbsPov$getRealViewX();
+
+   ValueFloat bbsPov$getRealViewZ();
 }

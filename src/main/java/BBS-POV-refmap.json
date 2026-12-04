@@ -1,0 +1,524 @@
+{
+  "mappings": {
+    "Glaxium/POV/integration/mixin/bbs/FormRendererPovMixin": {
+      "applyTransforms(Lnet/minecraft/client/util/math/MatrixStack;ZF)V": "Lmchorse/bbs_mod/forms/renderers/FormRenderer;applyTransforms(Lnet/minecraft/class_4587;ZF)V"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/AbstractHorseEntityPovAccessor": {
+      "items": "field_6962:Lnet/minecraft/class_1277;",
+      "setHorseFlag": "method_6769(IZ)V",
+      "updateSaddle": "method_6731()V"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/AbstractParentElementPovMixin": {
+      "setFocused(Lnet/minecraft/client/gui/Element;)V": "Lnet/minecraft/class_362;method_25395(Lnet/minecraft/class_364;)V"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/AdvancementToastPovAccessor": {
+      "advancement": "field_2205:Lnet/minecraft/class_161;"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/AnimatedResultButtonPovMixin": {
+      "appendClickableNarrations": "Lnet/minecraft/class_514;method_47399(Lnet/minecraft/class_6382;)V",
+      "currentRecipe": "Lnet/minecraft/class_514;method_2643()Lnet/minecraft/class_1860;",
+      "getTooltip": "Lnet/minecraft/class_514;method_2644()Ljava/util/List;",
+      "renderButton": "Lnet/minecraft/class_514;method_48579(Lnet/minecraft/class_332;IIF)V"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/AnvilScreenPovMixin": {
+      "renderForeground": "Lnet/minecraft/class_471;method_25444(Lnet/minecraft/class_332;IIF)V"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/BackgroundRendererPovMixin": {
+      "applyFog": "Lnet/minecraft/class_758;method_3211(Lnet/minecraft/class_4184;Lnet/minecraft/class_758$class_4596;FZF)V",
+      "render": "Lnet/minecraft/class_758;method_3210(Lnet/minecraft/class_4184;FLnet/minecraft/class_638;IF)V"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/BeaconScreenPovAccessor": {
+      "primaryEffect": "field_17412:Lnet/minecraft/class_1291;",
+      "secondaryEffect": "field_17413:Lnet/minecraft/class_1291;"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/BookEditScreenPovAccessor": {
+      "bookTitleSelectionManager": "field_24270:Lnet/minecraft/class_3728;",
+      "currentPage": "field_2840:I",
+      "currentPageSelectionManager": "field_24269:Lnet/minecraft/class_3728;",
+      "pages": "field_17116:Ljava/util/List;",
+      "signing": "field_2828:Z",
+      "title": "field_2847:Ljava/lang/String;"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/BookScreenPovAccessor": {
+      "contents": "field_17418:Lnet/minecraft/class_3872$class_3931;",
+      "pageIndex": "field_17119:I"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/BossBarHudPovAccessor": {
+      "bossBars": "field_2060:Ljava/util/Map;"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/ChatHudPovAccessor": {
+      "scrolledLines": "field_2066:I",
+      "visibleMessages": "field_2064:Ljava/util/List;"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/ChatHudPovMixin": {
+      "addMessage(Lnet/minecraft/text/Text;Lnet/minecraft/network/message/MessageSignatureData;Lnet/minecraft/client/gui/hud/MessageIndicator;)V": "Lnet/minecraft/class_338;method_44811(Lnet/minecraft/class_2561;Lnet/minecraft/class_7469;Lnet/minecraft/class_7591;)V",
+      "render": "Lnet/minecraft/class_338;method_1805(Lnet/minecraft/class_332;III)V"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/ChatInputSuggestorPovMixin": {
+      "showCommandSuggestions": "Lnet/minecraft/class_4717;method_23937()V"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/ChatScreenPovAccessor": {
+      "chatField": "field_2382:Lnet/minecraft/class_342;"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/ClientCommandSourcePovMixin": {
+      "getPlayerNames": "Lnet/minecraft/class_637;method_9262()Ljava/util/Collection;"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/ClientPlayerEntityPovAccessor": {
+      "activeHand": "field_3945:Lnet/minecraft/class_1268;",
+      "usingItem": "field_3915:Z"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/CreativeInventoryScreenPovMixin": {
+      "handledScreenTick": "Lnet/minecraft/class_481;method_37432()V",
+      "init": "Lnet/minecraft/class_481;method_25426()V",
+      "removed": "Lnet/minecraft/class_481;method_25432()V",
+      "render": "Lnet/minecraft/class_481;method_25394(Lnet/minecraft/class_332;IIF)V"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/DeathScreenPovAccessor": {
+      "message": "field_2450:Lnet/minecraft/class_2561;",
+      "scoreText": "field_26537:Lnet/minecraft/class_2561;",
+      "ticksSinceDeath": "field_2451:I"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/EnchantmentScreenPovMixin": {
+      "render": "Lnet/minecraft/class_486;method_25394(Lnet/minecraft/class_332;IIF)V"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/EntityPovAccessor": {
+      "netherPortalTime": "field_5972:I"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/EntitySelectorReaderPovMixin": {
+      "readRegular": "Lnet/minecraft/class_2303;method_9849()V"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/GameRendererHandPovMixin": {
+      "renderHand": "Lnet/minecraft/class_757;method_3172(Lnet/minecraft/class_4587;Lnet/minecraft/class_4184;F)V"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/GameRendererHurtPovMixin": {
+      "tiltViewWhenHurt": "Lnet/minecraft/class_757;method_3198(Lnet/minecraft/class_4587;F)V"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/GameRendererPovAccessor": {
+      "loadPostProcessor": "method_3168(Lnet/minecraft/class_2960;)V"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/GameRendererPovMixin": {
+      "Lnet/minecraft/client/render/GameRenderer;loadProjectionMatrix(Lorg/joml/Matrix4f;)V": "Lnet/minecraft/class_757;method_22709(Lorg/joml/Matrix4f;)V",
+      "getFov": "Lnet/minecraft/class_757;method_3196(Lnet/minecraft/class_4184;FZ)D",
+      "getNightVisionStrength": "Lnet/minecraft/class_757;method_3174(Lnet/minecraft/class_1309;F)F",
+      "renderFloatingItem": "Lnet/minecraft/class_757;method_3171(IIF)V",
+      "renderWorld": "Lnet/minecraft/class_757;method_3188(FJLnet/minecraft/class_4587;)V",
+      "showFloatingItem": "Lnet/minecraft/class_757;method_3189(Lnet/minecraft/class_1799;)V"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/GlDebugPovMixin": {
+      "enableDebug": "Lnet/minecraft/class_1008;method_4227(IZ)V",
+      "info(IIIIIJJ)V": "Lnet/minecraft/class_1008;method_4224(IIIIIJJ)V"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/HandledScreenPovAccessor": {
+      "cursorDragSlots": "field_2793:Ljava/util/Set;",
+      "cursorDragging": "field_2794:Z",
+      "draggedStackRemainder": "field_2803:I",
+      "heldButtonType": "field_2790:I"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/HeldItemRendererPovAccessor": {
+      "equipProgressMainHand": "field_4043:F",
+      "equipProgressOffHand": "field_4052:F",
+      "mainHand": "field_4047:Lnet/minecraft/class_1799;",
+      "offHand": "field_4048:Lnet/minecraft/class_1799;",
+      "prevEquipProgressMainHand": "field_4053:F",
+      "prevEquipProgressOffHand": "field_4051:F",
+      "renderArmHoldingItem": "method_3219(Lnet/minecraft/class_4587;Lnet/minecraft/class_4597;IFFLnet/minecraft/class_1306;)V",
+      "renderFirstPersonItem": "method_3228(Lnet/minecraft/class_742;FFLnet/minecraft/class_1268;FLnet/minecraft/class_1799;FLnet/minecraft/class_4587;Lnet/minecraft/class_4597;I)V"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/HeldItemRendererPovPickingMixin": {
+      "Lnet/minecraft/client/network/AbstractClientPlayerEntity;isUsingSpyglass()Z": "Lnet/minecraft/class_742;method_31550()Z",
+      "Lnet/minecraft/item/ItemStack;getMaxUseTime()I": "Lnet/minecraft/class_1799;method_7935()I",
+      "Lnet/minecraft/item/ItemStack;getUseAction()Lnet/minecraft/util/UseAction;": "Lnet/minecraft/class_1799;method_7976()Lnet/minecraft/class_1839;",
+      "applyEatOrDrinkTransformation": "Lnet/minecraft/class_759;method_3218(Lnet/minecraft/class_4587;FLnet/minecraft/class_1306;Lnet/minecraft/class_1799;)V",
+      "renderArmHoldingItem": "Lnet/minecraft/class_759;method_3219(Lnet/minecraft/class_4587;Lnet/minecraft/class_4597;IFFLnet/minecraft/class_1306;)V",
+      "renderFirstPersonItem": "Lnet/minecraft/class_759;method_3228(Lnet/minecraft/class_742;FFLnet/minecraft/class_1268;FLnet/minecraft/class_1799;FLnet/minecraft/class_4587;Lnet/minecraft/class_4597;I)V",
+      "renderItem(FLnet/minecraft/client/util/math/MatrixStack;Lnet/minecraft/client/render/VertexConsumerProvider$Immediate;Lnet/minecraft/client/network/ClientPlayerEntity;I)V": "Lnet/minecraft/class_759;method_22976(FLnet/minecraft/class_4587;Lnet/minecraft/class_4597$class_4598;Lnet/minecraft/class_746;I)V",
+      "renderItem(Lnet/minecraft/entity/LivingEntity;Lnet/minecraft/item/ItemStack;Lnet/minecraft/client/render/model/json/ModelTransformationMode;ZLnet/minecraft/client/util/math/MatrixStack;Lnet/minecraft/client/render/VertexConsumerProvider;I)V": "Lnet/minecraft/class_759;method_3233(Lnet/minecraft/class_1309;Lnet/minecraft/class_1799;Lnet/minecraft/class_811;ZLnet/minecraft/class_4587;Lnet/minecraft/class_4597;I)V"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/HorseEntityPovAccessor": {
+      "setHorseVariant": "method_6783(I)V"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/HorseScreenPovAccessor": {
+      "entity": "field_2941:Lnet/minecraft/class_1496;"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/InGameHudHeldItemPovAccessor": {
+      "currentStack": "field_2031:Lnet/minecraft/class_1799;",
+      "heldItemTooltipFade": "field_2040:I"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/InGameHudPovMixin": {
+      "render": "Lnet/minecraft/class_329;method_1753(Lnet/minecraft/class_332;F)V",
+      "renderCrosshair": "Lnet/minecraft/class_329;method_1736(Lnet/minecraft/class_332;)V",
+      "renderOverlay": "Lnet/minecraft/class_329;method_31977(Lnet/minecraft/class_332;Lnet/minecraft/class_2960;F)V",
+      "renderPortalOverlay": "Lnet/minecraft/class_329;method_1746(Lnet/minecraft/class_332;F)V",
+      "renderSpyglassOverlay": "Lnet/minecraft/class_329;method_32598(Lnet/minecraft/class_332;F)V",
+      "renderStatusEffectOverlay": "Lnet/minecraft/class_329;method_1765(Lnet/minecraft/class_332;)V",
+      "renderVignetteOverlay": "Lnet/minecraft/class_329;method_1735(Lnet/minecraft/class_332;Lnet/minecraft/class_1297;)V"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/InGameOverlayRendererPovMixin": {
+      "renderFireOverlay": "Lnet/minecraft/class_4603;method_23070(Lnet/minecraft/class_310;Lnet/minecraft/class_4587;)V",
+      "renderInWallOverlay": "Lnet/minecraft/class_4603;method_23068(Lnet/minecraft/class_1058;Lnet/minecraft/class_4587;)V",
+      "renderUnderwaterOverlay": "Lnet/minecraft/class_4603;method_23069(Lnet/minecraft/class_310;Lnet/minecraft/class_4587;)V"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/KeyboardPovPlaybackMixin": {
+      "onChar": "Lnet/minecraft/class_309;method_1457(JII)V",
+      "onKey": "Lnet/minecraft/class_309;method_1466(JIIII)V"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/LightmapTextureManagerPovMixin": {
+      "getDarknessFactor": "Lnet/minecraft/class_765;method_42597(F)F"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/LivingEntityPovAccessor": {
+      "activeItemStack": "field_6277:Lnet/minecraft/class_1799;",
+      "itemUseTimeLeft": "field_6222:I",
+      "setLivingFlag": "method_6085(IZ)V"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/LivingEntityStatusEffectPovMixin": {
+      "getStatusEffect": "Lnet/minecraft/class_1309;method_6112(Lnet/minecraft/class_1291;)Lnet/minecraft/class_1293;",
+      "hasStatusEffect": "Lnet/minecraft/class_1309;method_6059(Lnet/minecraft/class_1291;)Z"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/LoomScreenPovMixin": {
+      "mouseDragged": "Lnet/minecraft/class_494;method_25403(DDIDD)Z",
+      "mouseScrolled": "Lnet/minecraft/class_494;method_25401(DDD)Z",
+      "render": "Lnet/minecraft/class_494;method_25394(Lnet/minecraft/class_332;IIF)V"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/MerchantScreenPovAccessor": {
+      "indexStartOffset": "field_19163:I",
+      "selectedIndex": "field_19161:I"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/MinecraftClientPovInputMixin": {
+      "doAttack": "Lnet/minecraft/class_310;method_1536()Z",
+      "doItemUse": "Lnet/minecraft/class_310;method_1583()V",
+      "tick": "Lnet/minecraft/class_310;method_1574()V"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/MousePovPlaybackMixin": {
+      "onMouseButton": "Lnet/minecraft/class_312;method_1601(JIII)V",
+      "onMouseScroll": "Lnet/minecraft/class_312;method_1598(JDD)V",
+      "updateMouse": "Lnet/minecraft/class_312;method_1606()V"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/ParticleManagerPovAccessor": {
+      "createParticle": "method_3055(Lnet/minecraft/class_2394;DDDDDD)Lnet/minecraft/class_703;"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/ParticleManagerPovMixin": {
+      "addEmitter(Lnet/minecraft/entity/Entity;Lnet/minecraft/particle/ParticleEffect;)V": "Lnet/minecraft/class_702;method_3061(Lnet/minecraft/class_1297;Lnet/minecraft/class_2394;)V",
+      "addEmitter(Lnet/minecraft/entity/Entity;Lnet/minecraft/particle/ParticleEffect;I)V": "Lnet/minecraft/class_702;method_3051(Lnet/minecraft/class_1297;Lnet/minecraft/class_2394;I)V",
+      "addParticle(Lnet/minecraft/particle/ParticleEffect;DDDDDD)Lnet/minecraft/client/particle/Particle;": "Lnet/minecraft/class_702;method_3056(Lnet/minecraft/class_2394;DDDDDD)Lnet/minecraft/class_703;",
+      "tick": "Lnet/minecraft/class_702;method_3057()V"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/ParticlePovAccessor": {
+      "age": "field_3866:I",
+      "gravityStrength": "field_3844:F",
+      "maxAge": "field_3847:I",
+      "prevPosX": "field_3858:D",
+      "prevPosY": "field_3838:D",
+      "prevPosZ": "field_3856:D",
+      "velocityMultiplier": "field_28786:F",
+      "x": "field_3874:D",
+      "y": "field_3854:D",
+      "z": "field_3871:D"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/PlayerEntityPovMixin": {
+      "getDisplayName": "Lnet/minecraft/class_1657;method_5476()Lnet/minecraft/class_2561;",
+      "getName": "Lnet/minecraft/class_1657;method_5477()Lnet/minecraft/class_2561;"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/PlayerManagerPovMixin": {
+      "getPlayer(Ljava/lang/String;)Lnet/minecraft/server/network/ServerPlayerEntity;": "Lnet/minecraft/class_3324;method_14566(Ljava/lang/String;)Lnet/minecraft/class_3222;",
+      "getPlayerNames": "Lnet/minecraft/class_3324;method_14580()[Ljava/lang/String;"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/RecipeBookButtonPovMixin": {
+      "renderButton": "Lnet/minecraft/class_344;method_48579(Lnet/minecraft/class_332;IIF)V"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/RecipeBookResultsPovMixin": {
+      "draw": "Lnet/minecraft/class_513;method_2634(Lnet/minecraft/class_332;IIIIF)V"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/RecipeBookWidgetPovMixin": {
+      "mouseClicked": "Lnet/minecraft/class_507;method_25402(DDI)Z",
+      "render": "Lnet/minecraft/class_507;method_25394(Lnet/minecraft/class_332;IIF)V"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/ScreenPovMixin": {
+      "renderWithTooltip": "Lnet/minecraft/class_437;method_47413(Lnet/minecraft/class_332;IIF)V"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/ServerPlayerEntityPovMixin": {
+      "damage": "Lnet/minecraft/class_3222;method_5643(Lnet/minecraft/class_1282;F)Z",
+      "getPlayerListName": "Lnet/minecraft/class_3222;method_14206()Lnet/minecraft/class_2561;"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/StonecutterScreenPovMixin": {
+      "mouseDragged": "Lnet/minecraft/class_3979;method_25403(DDIDD)Z",
+      "mouseScrolled": "Lnet/minecraft/class_3979;method_25401(DDD)Z",
+      "render": "Lnet/minecraft/class_3979;method_25394(Lnet/minecraft/class_332;IIF)V"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/TextFieldWidgetPovAccessor": {
+      "selectionEnd": "field_2101:I",
+      "selectionStart": "field_2102:I"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/TexturedButtonWidgetPovAccessor": {
+      "texture": "field_2127:Lnet/minecraft/class_2960;"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/ToastManagerPovMixin": {
+      "add": "Lnet/minecraft/class_374;method_1999(Lnet/minecraft/class_368;)V"
+    },
+    "Glaxium/POV/integration/mixin/minecraft/WorldRendererPovMixin": {
+      "render": "Lnet/minecraft/class_761;method_22710(Lnet/minecraft/class_4587;FJZLnet/minecraft/class_4184;Lnet/minecraft/class_757;Lnet/minecraft/class_765;Lorg/joml/Matrix4f;)V",
+      "renderSky(Lnet/minecraft/client/util/math/MatrixStack;Lorg/joml/Matrix4f;FLnet/minecraft/client/render/Camera;ZLjava/lang/Runnable;)V": "Lnet/minecraft/class_761;method_3257(Lnet/minecraft/class_4587;Lorg/joml/Matrix4f;FLnet/minecraft/class_4184;ZLjava/lang/Runnable;)V"
+    }
+  },
+  "data": {
+    "named:intermediary": {
+      "Glaxium/POV/integration/mixin/bbs/FormRendererPovMixin": {
+        "applyTransforms(Lnet/minecraft/client/util/math/MatrixStack;ZF)V": "Lmchorse/bbs_mod/forms/renderers/FormRenderer;applyTransforms(Lnet/minecraft/class_4587;ZF)V"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/AbstractHorseEntityPovAccessor": {
+        "items": "field_6962:Lnet/minecraft/class_1277;",
+        "setHorseFlag": "method_6769(IZ)V",
+        "updateSaddle": "method_6731()V"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/AbstractParentElementPovMixin": {
+        "setFocused(Lnet/minecraft/client/gui/Element;)V": "Lnet/minecraft/class_362;method_25395(Lnet/minecraft/class_364;)V"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/AdvancementToastPovAccessor": {
+        "advancement": "field_2205:Lnet/minecraft/class_161;"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/AnimatedResultButtonPovMixin": {
+        "appendClickableNarrations": "Lnet/minecraft/class_514;method_47399(Lnet/minecraft/class_6382;)V",
+        "currentRecipe": "Lnet/minecraft/class_514;method_2643()Lnet/minecraft/class_1860;",
+        "getTooltip": "Lnet/minecraft/class_514;method_2644()Ljava/util/List;",
+        "renderButton": "Lnet/minecraft/class_514;method_48579(Lnet/minecraft/class_332;IIF)V"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/AnvilScreenPovMixin": {
+        "renderForeground": "Lnet/minecraft/class_471;method_25444(Lnet/minecraft/class_332;IIF)V"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/BackgroundRendererPovMixin": {
+        "applyFog": "Lnet/minecraft/class_758;method_3211(Lnet/minecraft/class_4184;Lnet/minecraft/class_758$class_4596;FZF)V",
+        "render": "Lnet/minecraft/class_758;method_3210(Lnet/minecraft/class_4184;FLnet/minecraft/class_638;IF)V"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/BeaconScreenPovAccessor": {
+        "primaryEffect": "field_17412:Lnet/minecraft/class_1291;",
+        "secondaryEffect": "field_17413:Lnet/minecraft/class_1291;"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/BookEditScreenPovAccessor": {
+        "bookTitleSelectionManager": "field_24270:Lnet/minecraft/class_3728;",
+        "currentPage": "field_2840:I",
+        "currentPageSelectionManager": "field_24269:Lnet/minecraft/class_3728;",
+        "pages": "field_17116:Ljava/util/List;",
+        "signing": "field_2828:Z",
+        "title": "field_2847:Ljava/lang/String;"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/BookScreenPovAccessor": {
+        "contents": "field_17418:Lnet/minecraft/class_3872$class_3931;",
+        "pageIndex": "field_17119:I"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/BossBarHudPovAccessor": {
+        "bossBars": "field_2060:Ljava/util/Map;"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/ChatHudPovAccessor": {
+        "scrolledLines": "field_2066:I",
+        "visibleMessages": "field_2064:Ljava/util/List;"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/ChatHudPovMixin": {
+        "addMessage(Lnet/minecraft/text/Text;Lnet/minecraft/network/message/MessageSignatureData;Lnet/minecraft/client/gui/hud/MessageIndicator;)V": "Lnet/minecraft/class_338;method_44811(Lnet/minecraft/class_2561;Lnet/minecraft/class_7469;Lnet/minecraft/class_7591;)V",
+        "render": "Lnet/minecraft/class_338;method_1805(Lnet/minecraft/class_332;III)V"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/ChatInputSuggestorPovMixin": {
+        "showCommandSuggestions": "Lnet/minecraft/class_4717;method_23937()V"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/ChatScreenPovAccessor": {
+        "chatField": "field_2382:Lnet/minecraft/class_342;"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/ClientCommandSourcePovMixin": {
+        "getPlayerNames": "Lnet/minecraft/class_637;method_9262()Ljava/util/Collection;"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/ClientPlayerEntityPovAccessor": {
+        "activeHand": "field_3945:Lnet/minecraft/class_1268;",
+        "usingItem": "field_3915:Z"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/CreativeInventoryScreenPovMixin": {
+        "handledScreenTick": "Lnet/minecraft/class_481;method_37432()V",
+        "init": "Lnet/minecraft/class_481;method_25426()V",
+        "removed": "Lnet/minecraft/class_481;method_25432()V",
+        "render": "Lnet/minecraft/class_481;method_25394(Lnet/minecraft/class_332;IIF)V"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/DeathScreenPovAccessor": {
+        "message": "field_2450:Lnet/minecraft/class_2561;",
+        "scoreText": "field_26537:Lnet/minecraft/class_2561;",
+        "ticksSinceDeath": "field_2451:I"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/EnchantmentScreenPovMixin": {
+        "render": "Lnet/minecraft/class_486;method_25394(Lnet/minecraft/class_332;IIF)V"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/EntityPovAccessor": {
+        "netherPortalTime": "field_5972:I"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/EntitySelectorReaderPovMixin": {
+        "readRegular": "Lnet/minecraft/class_2303;method_9849()V"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/GameRendererHandPovMixin": {
+        "renderHand": "Lnet/minecraft/class_757;method_3172(Lnet/minecraft/class_4587;Lnet/minecraft/class_4184;F)V"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/GameRendererHurtPovMixin": {
+        "tiltViewWhenHurt": "Lnet/minecraft/class_757;method_3198(Lnet/minecraft/class_4587;F)V"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/GameRendererPovAccessor": {
+        "loadPostProcessor": "method_3168(Lnet/minecraft/class_2960;)V"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/GameRendererPovMixin": {
+        "Lnet/minecraft/client/render/GameRenderer;loadProjectionMatrix(Lorg/joml/Matrix4f;)V": "Lnet/minecraft/class_757;method_22709(Lorg/joml/Matrix4f;)V",
+        "getFov": "Lnet/minecraft/class_757;method_3196(Lnet/minecraft/class_4184;FZ)D",
+        "getNightVisionStrength": "Lnet/minecraft/class_757;method_3174(Lnet/minecraft/class_1309;F)F",
+        "renderFloatingItem": "Lnet/minecraft/class_757;method_3171(IIF)V",
+        "renderWorld": "Lnet/minecraft/class_757;method_3188(FJLnet/minecraft/class_4587;)V",
+        "showFloatingItem": "Lnet/minecraft/class_757;method_3189(Lnet/minecraft/class_1799;)V"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/GlDebugPovMixin": {
+        "enableDebug": "Lnet/minecraft/class_1008;method_4227(IZ)V",
+        "info(IIIIIJJ)V": "Lnet/minecraft/class_1008;method_4224(IIIIIJJ)V"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/HandledScreenPovAccessor": {
+        "cursorDragSlots": "field_2793:Ljava/util/Set;",
+        "cursorDragging": "field_2794:Z",
+        "draggedStackRemainder": "field_2803:I",
+        "heldButtonType": "field_2790:I"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/HeldItemRendererPovAccessor": {
+        "equipProgressMainHand": "field_4043:F",
+        "equipProgressOffHand": "field_4052:F",
+        "mainHand": "field_4047:Lnet/minecraft/class_1799;",
+        "offHand": "field_4048:Lnet/minecraft/class_1799;",
+        "prevEquipProgressMainHand": "field_4053:F",
+        "prevEquipProgressOffHand": "field_4051:F",
+        "renderArmHoldingItem": "method_3219(Lnet/minecraft/class_4587;Lnet/minecraft/class_4597;IFFLnet/minecraft/class_1306;)V",
+        "renderFirstPersonItem": "method_3228(Lnet/minecraft/class_742;FFLnet/minecraft/class_1268;FLnet/minecraft/class_1799;FLnet/minecraft/class_4587;Lnet/minecraft/class_4597;I)V"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/HeldItemRendererPovPickingMixin": {
+        "Lnet/minecraft/client/network/AbstractClientPlayerEntity;isUsingSpyglass()Z": "Lnet/minecraft/class_742;method_31550()Z",
+        "Lnet/minecraft/item/ItemStack;getMaxUseTime()I": "Lnet/minecraft/class_1799;method_7935()I",
+        "Lnet/minecraft/item/ItemStack;getUseAction()Lnet/minecraft/util/UseAction;": "Lnet/minecraft/class_1799;method_7976()Lnet/minecraft/class_1839;",
+        "applyEatOrDrinkTransformation": "Lnet/minecraft/class_759;method_3218(Lnet/minecraft/class_4587;FLnet/minecraft/class_1306;Lnet/minecraft/class_1799;)V",
+        "renderArmHoldingItem": "Lnet/minecraft/class_759;method_3219(Lnet/minecraft/class_4587;Lnet/minecraft/class_4597;IFFLnet/minecraft/class_1306;)V",
+        "renderFirstPersonItem": "Lnet/minecraft/class_759;method_3228(Lnet/minecraft/class_742;FFLnet/minecraft/class_1268;FLnet/minecraft/class_1799;FLnet/minecraft/class_4587;Lnet/minecraft/class_4597;I)V",
+        "renderItem(FLnet/minecraft/client/util/math/MatrixStack;Lnet/minecraft/client/render/VertexConsumerProvider$Immediate;Lnet/minecraft/client/network/ClientPlayerEntity;I)V": "Lnet/minecraft/class_759;method_22976(FLnet/minecraft/class_4587;Lnet/minecraft/class_4597$class_4598;Lnet/minecraft/class_746;I)V",
+        "renderItem(Lnet/minecraft/entity/LivingEntity;Lnet/minecraft/item/ItemStack;Lnet/minecraft/client/render/model/json/ModelTransformationMode;ZLnet/minecraft/client/util/math/MatrixStack;Lnet/minecraft/client/render/VertexConsumerProvider;I)V": "Lnet/minecraft/class_759;method_3233(Lnet/minecraft/class_1309;Lnet/minecraft/class_1799;Lnet/minecraft/class_811;ZLnet/minecraft/class_4587;Lnet/minecraft/class_4597;I)V"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/HorseEntityPovAccessor": {
+        "setHorseVariant": "method_6783(I)V"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/HorseScreenPovAccessor": {
+        "entity": "field_2941:Lnet/minecraft/class_1496;"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/InGameHudHeldItemPovAccessor": {
+        "currentStack": "field_2031:Lnet/minecraft/class_1799;",
+        "heldItemTooltipFade": "field_2040:I"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/InGameHudPovMixin": {
+        "render": "Lnet/minecraft/class_329;method_1753(Lnet/minecraft/class_332;F)V",
+        "renderCrosshair": "Lnet/minecraft/class_329;method_1736(Lnet/minecraft/class_332;)V",
+        "renderOverlay": "Lnet/minecraft/class_329;method_31977(Lnet/minecraft/class_332;Lnet/minecraft/class_2960;F)V",
+        "renderPortalOverlay": "Lnet/minecraft/class_329;method_1746(Lnet/minecraft/class_332;F)V",
+        "renderSpyglassOverlay": "Lnet/minecraft/class_329;method_32598(Lnet/minecraft/class_332;F)V",
+        "renderStatusEffectOverlay": "Lnet/minecraft/class_329;method_1765(Lnet/minecraft/class_332;)V",
+        "renderVignetteOverlay": "Lnet/minecraft/class_329;method_1735(Lnet/minecraft/class_332;Lnet/minecraft/class_1297;)V"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/InGameOverlayRendererPovMixin": {
+        "renderFireOverlay": "Lnet/minecraft/class_4603;method_23070(Lnet/minecraft/class_310;Lnet/minecraft/class_4587;)V",
+        "renderInWallOverlay": "Lnet/minecraft/class_4603;method_23068(Lnet/minecraft/class_1058;Lnet/minecraft/class_4587;)V",
+        "renderUnderwaterOverlay": "Lnet/minecraft/class_4603;method_23069(Lnet/minecraft/class_310;Lnet/minecraft/class_4587;)V"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/KeyboardPovPlaybackMixin": {
+        "onChar": "Lnet/minecraft/class_309;method_1457(JII)V",
+        "onKey": "Lnet/minecraft/class_309;method_1466(JIIII)V"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/LightmapTextureManagerPovMixin": {
+        "getDarknessFactor": "Lnet/minecraft/class_765;method_42597(F)F"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/LivingEntityPovAccessor": {
+        "activeItemStack": "field_6277:Lnet/minecraft/class_1799;",
+        "itemUseTimeLeft": "field_6222:I",
+        "setLivingFlag": "method_6085(IZ)V"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/LivingEntityStatusEffectPovMixin": {
+        "getStatusEffect": "Lnet/minecraft/class_1309;method_6112(Lnet/minecraft/class_1291;)Lnet/minecraft/class_1293;",
+        "hasStatusEffect": "Lnet/minecraft/class_1309;method_6059(Lnet/minecraft/class_1291;)Z"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/LoomScreenPovMixin": {
+        "mouseDragged": "Lnet/minecraft/class_494;method_25403(DDIDD)Z",
+        "mouseScrolled": "Lnet/minecraft/class_494;method_25401(DDD)Z",
+        "render": "Lnet/minecraft/class_494;method_25394(Lnet/minecraft/class_332;IIF)V"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/MerchantScreenPovAccessor": {
+        "indexStartOffset": "field_19163:I",
+        "selectedIndex": "field_19161:I"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/MinecraftClientPovInputMixin": {
+        "doAttack": "Lnet/minecraft/class_310;method_1536()Z",
+        "doItemUse": "Lnet/minecraft/class_310;method_1583()V",
+        "tick": "Lnet/minecraft/class_310;method_1574()V"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/MousePovPlaybackMixin": {
+        "onMouseButton": "Lnet/minecraft/class_312;method_1601(JIII)V",
+        "onMouseScroll": "Lnet/minecraft/class_312;method_1598(JDD)V",
+        "updateMouse": "Lnet/minecraft/class_312;method_1606()V"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/ParticleManagerPovAccessor": {
+        "createParticle": "method_3055(Lnet/minecraft/class_2394;DDDDDD)Lnet/minecraft/class_703;"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/ParticleManagerPovMixin": {
+        "addEmitter(Lnet/minecraft/entity/Entity;Lnet/minecraft/particle/ParticleEffect;)V": "Lnet/minecraft/class_702;method_3061(Lnet/minecraft/class_1297;Lnet/minecraft/class_2394;)V",
+        "addEmitter(Lnet/minecraft/entity/Entity;Lnet/minecraft/particle/ParticleEffect;I)V": "Lnet/minecraft/class_702;method_3051(Lnet/minecraft/class_1297;Lnet/minecraft/class_2394;I)V",
+        "addParticle(Lnet/minecraft/particle/ParticleEffect;DDDDDD)Lnet/minecraft/client/particle/Particle;": "Lnet/minecraft/class_702;method_3056(Lnet/minecraft/class_2394;DDDDDD)Lnet/minecraft/class_703;",
+        "tick": "Lnet/minecraft/class_702;method_3057()V"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/ParticlePovAccessor": {
+        "age": "field_3866:I",
+        "gravityStrength": "field_3844:F",
+        "maxAge": "field_3847:I",
+        "prevPosX": "field_3858:D",
+        "prevPosY": "field_3838:D",
+        "prevPosZ": "field_3856:D",
+        "velocityMultiplier": "field_28786:F",
+        "x": "field_3874:D",
+        "y": "field_3854:D",
+        "z": "field_3871:D"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/PlayerEntityPovMixin": {
+        "getDisplayName": "Lnet/minecraft/class_1657;method_5476()Lnet/minecraft/class_2561;",
+        "getName": "Lnet/minecraft/class_1657;method_5477()Lnet/minecraft/class_2561;"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/PlayerManagerPovMixin": {
+        "getPlayer(Ljava/lang/String;)Lnet/minecraft/server/network/ServerPlayerEntity;": "Lnet/minecraft/class_3324;method_14566(Ljava/lang/String;)Lnet/minecraft/class_3222;",
+        "getPlayerNames": "Lnet/minecraft/class_3324;method_14580()[Ljava/lang/String;"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/RecipeBookButtonPovMixin": {
+        "renderButton": "Lnet/minecraft/class_344;method_48579(Lnet/minecraft/class_332;IIF)V"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/RecipeBookResultsPovMixin": {
+        "draw": "Lnet/minecraft/class_513;method_2634(Lnet/minecraft/class_332;IIIIF)V"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/RecipeBookWidgetPovMixin": {
+        "mouseClicked": "Lnet/minecraft/class_507;method_25402(DDI)Z",
+        "render": "Lnet/minecraft/class_507;method_25394(Lnet/minecraft/class_332;IIF)V"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/ScreenPovMixin": {
+        "renderWithTooltip": "Lnet/minecraft/class_437;method_47413(Lnet/minecraft/class_332;IIF)V"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/ServerPlayerEntityPovMixin": {
+        "damage": "Lnet/minecraft/class_3222;method_5643(Lnet/minecraft/class_1282;F)Z",
+        "getPlayerListName": "Lnet/minecraft/class_3222;method_14206()Lnet/minecraft/class_2561;"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/StonecutterScreenPovMixin": {
+        "mouseDragged": "Lnet/minecraft/class_3979;method_25403(DDIDD)Z",
+        "mouseScrolled": "Lnet/minecraft/class_3979;method_25401(DDD)Z",
+        "render": "Lnet/minecraft/class_3979;method_25394(Lnet/minecraft/class_332;IIF)V"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/TextFieldWidgetPovAccessor": {
+        "selectionEnd": "field_2101:I",
+        "selectionStart": "field_2102:I"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/TexturedButtonWidgetPovAccessor": {
+        "texture": "field_2127:Lnet/minecraft/class_2960;"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/ToastManagerPovMixin": {
+        "add": "Lnet/minecraft/class_374;method_1999(Lnet/minecraft/class_368;)V"
+      },
+      "Glaxium/POV/integration/mixin/minecraft/WorldRendererPovMixin": {
+        "render": "Lnet/minecraft/class_761;method_22710(Lnet/minecraft/class_4587;FJZLnet/minecraft/class_4184;Lnet/minecraft/class_757;Lnet/minecraft/class_765;Lorg/joml/Matrix4f;)V",
+        "renderSky(Lnet/minecraft/client/util/math/MatrixStack;Lorg/joml/Matrix4f;FLnet/minecraft/client/render/Camera;ZLjava/lang/Runnable;)V": "Lnet/minecraft/class_761;method_3257(Lnet/minecraft/class_4587;Lorg/joml/Matrix4f;FLnet/minecraft/class_4184;ZLjava/lang/Runnable;)V"
+      }
+    }
+  }
+}

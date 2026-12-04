@@ -1,10 +1,9 @@
 package Glaxium.POV.integration.access.minecraft;
 
-import net.minecraft.client.gui.screen.ingame.BookScreen;
+import net.minecraft.client.gui.screen.ingame.BookScreen.Contents;
 
-/** Feature-facing accessor. Mixin implements this; do not import mixin types from features. */
-public interface BookScreenPovAccess
-{
-    BookScreen.Contents bbsPov$getContents();
-    int bbsPov$getPageIndex();
+public interface BookScreenPovAccess {
+   Contents bbsPov$getContents();
+
+   int bbsPov$getPageIndex();
 }

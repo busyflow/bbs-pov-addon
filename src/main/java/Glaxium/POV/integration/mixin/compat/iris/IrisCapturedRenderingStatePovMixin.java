@@ -9,17 +9,21 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Pseudo
-@Mixin(targets = "net.irisshaders.iris.uniforms.CapturedRenderingState", remap = false)
-public class IrisCapturedRenderingStatePovMixin
-{
-    @Inject(method = "getDarknessLightFactor", at = @At("HEAD"), cancellable = true)
-    private void bbsPov$getDarknessLightFactor(CallbackInfoReturnable<Float> info)
-    {
-        float delta = MinecraftClient.getInstance().getTickDelta();
-        float factor = PovDarknessHelper.resolveDarknessLightFactor(delta);
-        if (factor >= 0.0F)
-        {
-            info.setReturnValue(factor);
-        }
-    }
+@Mixin(
+   targets = {"net.irisshaders.iris.uniforms.CapturedRenderingState"},
+   remap = false
+)
+public class IrisCapturedRenderingStatePovMixin {
+   @Inject(
+      method = {"getDarknessLightFactor"},
+      at = {@At("HEAD")},
+      cancellable = true
+   )
+   private void bbsPov$getDarknessLightFactor(CallbackInfoReturnable<Float> info) {
+      float delta = MinecraftClient.getInstance().getTickDelta();
+      float factor = PovDarknessHelper.resolveDarknessLightFactor(delta);
+      if (factor >= 0.0F) {
+         info.setReturnValue(factor);
+      }
+   }
 }

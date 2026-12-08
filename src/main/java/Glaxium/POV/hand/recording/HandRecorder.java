@@ -88,11 +88,11 @@ public final class HandRecorder {
       float offEquip = held != null ? held.bbsPov$getEquipProgressOffHand() : 1.0F;
       boolean isThirdPerson = client.options != null && !client.options.getPerspective().isFirstPerson();
       if (isThirdPerson) {
-         if (mainEquip < 1.0F && !renderedMain.isEmpty()) {
+         if (mainEquip < 1.0F) {
             mainEquip = 1.0F;
          }
 
-         if (offEquip < 1.0F && !renderedOff.isEmpty()) {
+         if (offEquip < 1.0F) {
             offEquip = 1.0F;
          }
       }

@@ -13,6 +13,7 @@ import mchorse.bbs_mod.forms.entities.IEntity;
 import mchorse.bbs_mod.settings.values.numeric.ValueBoolean;
 import mchorse.bbs_mod.settings.values.numeric.ValueFloat;
 import net.minecraft.item.ItemStack;
+import net.minecraft.item.ThrowablePotionItem;
 import net.minecraft.util.UseAction;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;
@@ -84,7 +85,7 @@ public class ReplayPovMixin implements ReplayPovAccess {
          && playback.replay() == replay
          && replay.keyframes instanceof ReplayKeyframesPovAccess access) {
          ItemStack stack = (ItemStack)useClip.itemStack.get();
-         if (stack != null && !stack.isEmpty() && stack.getUseAction() != UseAction.NONE) {
+         if (stack != null && !stack.isEmpty() && !(stack.getItem() instanceof ThrowablePotionItem) && stack.getUseAction() != UseAction.NONE) {
             RecordedHandData hand = access.bbsPov$getHand();
             if (hand != null && (Integer)hand.activeHand.interpolate((float)tick, 0) == 0) {
                return;

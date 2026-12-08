@@ -115,6 +115,23 @@ public final class HandStateApplier {
          if (state.model == null || state.model.isBlank()) {
             state.model = "player/steve";
          }
+
+         if (state.texture == null) {
+            if (replay != null && replay.properties != null && replay.properties.get("texture") instanceof mchorse.bbs_mod.utils.keyframes.KeyframeChannel<?> texChannel && !texChannel.isEmpty()) {
+               float t = panel != null ? panel.getCursor() : 0.0F;
+               Object val = texChannel.interpolate(t);
+               if (val instanceof Link linkVal) {
+                  state.texture = linkVal;
+               }
+            }
+
+            if (state.texture == null && replay != null && replay.form.get() != null) {
+               Form rootForm = FormUtils.getRoot((Form)replay.form.get());
+               if (rootForm != null && rootForm.get("texture") instanceof mchorse.bbs_mod.settings.values.core.ValueLink vl && vl.get() != null) {
+                  state.texture = vl.get();
+               }
+            }
+         }
       } else {
          if (state.model == null || state.model.isBlank()) {
             String model = (String)baseModelForm.model.get();
@@ -126,7 +143,17 @@ public final class HandStateApplier {
          }
 
          if (state.texture == null) {
-            state.texture = state.model.equals(baseModelForm.model.get()) ? (Link)baseModelForm.texture.get() : null;
+            if (replay != null && replay.properties != null && replay.properties.get("texture") instanceof mchorse.bbs_mod.utils.keyframes.KeyframeChannel<?> texChannel && !texChannel.isEmpty()) {
+               float t = panel != null ? panel.getCursor() : 0.0F;
+               Object val = texChannel.interpolate(t);
+               if (val instanceof Link linkVal) {
+                  state.texture = linkVal;
+               }
+            }
+
+            if (state.texture == null) {
+               state.texture = state.model.equals(baseModelForm.model.get()) ? (Link)baseModelForm.texture.get() : null;
+            }
          }
 
          if (state.color == null && baseModelForm.color.get() != null) {

@@ -152,7 +152,7 @@ public final class PovReplayParticleEmitter {
             }
 
             emitFireworkParticles(client, origin, height, entity, replay, replayTick, cursor, handData);
-            emitMotionParticles(client, origin, replay, cursor);
+            emitMotionParticles(client, origin, replay, replayTick, cursor);
 
             if (actions == null) {
                 continue;
@@ -177,7 +177,7 @@ public final class PovReplayParticleEmitter {
         }
     }
 
-    private static void emitMotionParticles(MinecraftClient client, Vec3d origin, Replay replay, int cursorTick) {
+    private static void emitMotionParticles(MinecraftClient client, Vec3d origin, Replay replay, float replayTick, int cursorTick) {
         if (client.world == null || origin == null) {
             return;
         }
@@ -220,8 +220,14 @@ public final class PovReplayParticleEmitter {
                 client.particleManager.addParticle(ParticleTypes.BUBBLE, px, py, pz, 0.0, 0.05, 0.0);
             }
         } else {
+            boolean isSprinting = false;
+            if (replay.keyframes != null && !replay.keyframes.sprinting.isEmpty()) {
+                isSprinting = EntityState.isOn(replay.keyframes.sprinting.interpolate(replayTick));
+            } else {
+                isSprinting = horizontalSpeed > 0.26;
+            }
             BlockState groundState = client.world.getBlockState(groundPos);
-            if (horizontalSpeed > 0.18 && !groundState.isAir() && groundState.isSolidBlock(client.world, groundPos)) {
+            if (isSprinting && horizontalSpeed > 0.15 && !groundState.isAir() && groundState.isSolidBlock(client.world, groundPos)) {
                 BlockStateParticleEffect blockEffect = new BlockStateParticleEffect(ParticleTypes.BLOCK, groundState);
                 int count = 2 + RANDOM.nextInt(3);
                 for (int i = 0; i < count; ++i) {

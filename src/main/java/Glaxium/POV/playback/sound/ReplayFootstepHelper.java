@@ -71,7 +71,7 @@ public final class ReplayFootstepHelper {
                   client.world.playSound(origin.x, origin.y, origin.z, group.getFallSound(), SoundCategory.PLAYERS, fallVol, group.getPitch() * 0.9F, false);
                   state.distanceAccumulator = 0.0;
                } else if (onGround && horizontalDistance > 0.015 && !inWater) {
-                  boolean isSprinting = horizontalDistance > 0.22;
+                  boolean isSprinting = horizontalDistance > 0.26;
                   state.distanceAccumulator += horizontalDistance;
                   double stepStride = isSprinting ? 0.95 : 1.45;
                   if (state.distanceAccumulator >= stepStride) {

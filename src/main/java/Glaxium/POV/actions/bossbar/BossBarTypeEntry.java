@@ -19,6 +19,11 @@ public final class BossBarTypeEntry {
    public static final BossBarTypeEntry DRAGON = register("dragon", "Ender Dragon", "Ender Dragon", "pink", "progress");
    public static final BossBarTypeEntry WITHER = register("wither", "Wither", "Wither", "purple", "progress");
    public static final BossBarTypeEntry RAID = register("raid", "Raid", "Raid", "red", "notched_10");
+   public static final BossBarTypeEntry SNOW_GOLEM = register("snow_golem", "Snow Golem Monster", "Snow Golem Monster", "blue", "progress");
+   public static final BossBarTypeEntry DRUM_MAGE = register("drum_mage", "Drum Mage", "Drum Mage", "green", "progress");
+   public static final BossBarTypeEntry MEGA_GOLEM = register("mega_golem", "Mega Golem", "Mega Golem", "green", "progress");
+   public static final BossBarTypeEntry ALPHA_URSUS = register("alpha_ursus", "Alpha Ursus", "Alpha Ursus", "blue", "progress");
+   public static final BossBarTypeEntry URSUS = register("ursus", "Ursus", "Ursus", "white", "progress");
 
    private BossBarTypeEntry(String id, String name, String defaultTitle, String defaultColor, String defaultStyle) {
       this.id = id;
@@ -55,6 +60,11 @@ public final class BossBarTypeEntry {
       return switch (var1) {
          case "wither" -> new ItemStack(Items.WITHER_SKELETON_SKULL);
          case "raid" -> new ItemStack(Items.TOTEM_OF_UNDYING);
+         case "snow_golem" -> new ItemStack(Items.CARVED_PUMPKIN);
+         case "drum_mage" -> new ItemStack(Items.NOTE_BLOCK);
+         case "mega_golem" -> new ItemStack(Items.EMERALD_BLOCK);
+         case "alpha_ursus" -> new ItemStack(Items.BLUE_ICE);
+         case "ursus" -> new ItemStack(Items.SNOW_BLOCK);
          default -> new ItemStack(Items.DRAGON_HEAD);
       };
    }
